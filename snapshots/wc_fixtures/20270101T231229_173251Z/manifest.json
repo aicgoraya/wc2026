@@ -1,0 +1,17 @@
+{
+  "dataset": "wc_fixtures",
+  "snapshot_id": "20270101T231229_173251Z",
+  "created_utc": "2027-01-01T23:12:29.173251+00:00",
+  "meta": {
+    "source": "football_data",
+    "raw_path": "data/raw/football_data/20270101T231229_159823Z.json",
+    "fetched_at_utc": "2027-01-01T23:12:29.159823+00:00",
+    "url": "https://api.football-data.org/v4/competitions/WC/matches",
+    "X-Requests-Available-Minute": "9",
+    "X-RequestCounter-Reset": "60",
+    "X-API-Version": "v4"
+  },
+  "frames": {
+    "matches": 104
+  }
+}
